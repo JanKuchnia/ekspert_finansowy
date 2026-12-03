@@ -1,0 +1,29 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "fraunces",
+        "createdAt": "2026-12-03T12:44:05.777Z",
+        "reason": "fonts mandated by docs/brand.md design tokens (project doc, not re-confirmed by user)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-03T12:44:05.800Z",
+        "reason": "fonts mandated by docs/brand.md design tokens (project doc, not re-confirmed by user)"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-03T12:44:11.986Z",
+        "reason": "background #FAF6F0 is the neutral token in docs/brand.md (soft style), not re-confirmed by user"
+      }
+    ]
+  }
+}
