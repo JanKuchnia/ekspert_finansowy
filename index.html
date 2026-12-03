@@ -7,69 +7,86 @@
 <meta name="description" content="Marcin Nowak, ekspert finansowy w Krakowie. Kredyty hipoteczne, firmowe i gotówkowe wytłumaczone prostymi słowami. Zadzwoń lub umów spotkanie na Czyżówce.">
 <link rel="canonical" href="https://nowak-finanse.example/">
 <style>
+/* Hallmark · macrostructure: Long Document (ruled editorial list) · tone: warm-professional · anchor hue: terracotta 30°
+ * pre-emit critique: P4 H4 E4 S4 R5 V4 */
 /* DEMO: fonts fall back to Georgia/system until Fraunces + Inter are self-hosted in /public */
-:root{--primary:#1F3A4D;--secondary:#4F6B5E;--tertiary:#A8482F;--neutral:#FAF6F0;--surface:#fff;--alt:#F1E9DD;--text:#1E252B;--muted:#55606A;--border:#DDD2C2;--shadow:0 8px 24px rgba(31,58,77,.08)}
+:root{--primary:#1F3A4D;--secondary:#4F6B5E;--tertiary:#A8482F;--neutral:#FAF6F0;--surface:#fff;--alt:#F1E9DD;--text:#1E252B;--muted:#55606A;--border:#DDD2C2;--on-dark-muted:#E6EDF2;--shadow:0 8px 24px rgba(31,58,77,.08);--font-display:Fraunces,Georgia,serif;--font-body:Inter,system-ui,sans-serif;--ease-out:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
 html{scroll-behavior:smooth}
-body{font:400 16px/1.65 Inter,system-ui,sans-serif;background:var(--neutral);color:var(--text)}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--primary);font-weight:600;letter-spacing:-.01em}
-h1{font-size:clamp(36px,5.5vw,52px);line-height:1.1}
+body{font:400 16px/1.65 var(--font-body);background:var(--neutral);color:var(--text)}
+h1,h2,h3{font-family:var(--font-display);color:var(--primary);font-weight:600;letter-spacing:-.01em;overflow-wrap:anywhere;min-width:0}
+h1{font-size:clamp(36px,6vw,60px);line-height:1.08}
 h2{font-size:clamp(28px,4vw,38px);line-height:1.15;margin-bottom:16px}
-h3{font-size:24px;line-height:1.25;margin-bottom:8px}
+h3{font-size:26px;line-height:1.25}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 section{padding:96px 0}
 .alt{background:var(--alt)}
 .lead{font-size:19px;color:var(--muted);max-width:56ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:9999px;font:600 16px/1 Inter,system-ui,sans-serif;text-decoration:none;border:1px solid transparent;transition:background .2s,color .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:9999px;font:600 16px/1 var(--font-body);text-decoration:none;border:1px solid transparent;transition:background .2s var(--ease-out),color .2s var(--ease-out),border-color .2s var(--ease-out)}
 .btn-p{background:var(--tertiary);color:#fff}.btn-p:hover{background:var(--primary)}
 .btn-s{background:var(--surface);color:var(--primary);border-color:var(--border)}.btn-s:hover{border-color:var(--primary)}
+.btn:active{transform:translateY(1px)}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
 header{position:sticky;top:0;z-index:10;background:rgba(250,246,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:24px}
-.logo{font:600 20px/1.2 Fraunces,Georgia,serif;color:var(--primary);text-decoration:none}
-.logo small{display:block;font:400 13px/1.2 Inter,system-ui,sans-serif;color:var(--muted)}
+.logo{font:600 20px/1.2 var(--font-display);color:var(--primary);text-decoration:none}
+.logo small{display:block;font:400 13px/1.2 var(--font-body);color:var(--muted)}
 nav{display:flex;gap:24px;align-items:center}
-nav a:not(.btn){text-decoration:none;font-weight:500}nav a:not(.btn):hover{color:var(--tertiary)}
-.hero{padding:88px 0 96px}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:center}
-.hero p.lead{margin:24px 0 32px}
+nav a:not(.btn){text-decoration:none;font-weight:500;white-space:nowrap}nav a:not(.btn):hover{color:var(--tertiary)}
+.hero{padding:96px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:72px;align-items:end}
+.hero p.lead{margin:28px 0 36px}
 .cta{display:flex;gap:16px;flex-wrap:wrap}
 .hours{margin-top:24px;color:var(--muted);font-size:14px}
-.portrait{background:var(--surface);border:1px solid var(--border);border-radius:24px;box-shadow:var(--shadow);padding:32px;text-align:center}
-.mono{width:160px;height:160px;border-radius:9999px;margin:0 auto 20px;background:var(--alt);display:grid;place-items:center;font:600 56px Fraunces,Georgia,serif;color:var(--primary)}
-.portrait strong{display:block;font:600 22px Fraunces,Georgia,serif;color:var(--primary)}
-.portrait span{color:var(--muted);font-size:15px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:48px}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:32px;box-shadow:var(--shadow);display:flex;flex-direction:column}
-.card p{color:var(--muted);margin-bottom:20px}
-.card ul{list-style:none;padding:0;margin-bottom:24px;font-size:15px}
-.card li{padding-left:20px;position:relative;margin-bottom:6px}
-.card li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--secondary)}
-.card a.more{margin-top:auto;font-weight:600;color:var(--tertiary)}
-.steps{counter-reset:s;list-style:none;padding:0}
-.steps li{counter-increment:s;position:relative;padding-top:56px}
-.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:9999px;background:var(--secondary);color:#fff;font:600 18px/40px Inter,sans-serif;text-align:center}
+.side{border-left:3px solid var(--tertiary);padding-left:28px}
+.side .mono{width:88px;height:88px;border-radius:9999px;background:var(--alt);display:grid;place-items:center;font:600 32px var(--font-display);color:var(--primary);margin-bottom:16px}
+.side strong{display:block;font:600 22px var(--font-display);color:var(--primary)}
+.side span{color:var(--muted);font-size:15px}
+.rating{margin-top:20px;padding-top:20px;border-top:1px solid var(--border);font-size:15px;color:var(--muted)}
+.rating b{font:600 28px var(--font-display);color:var(--primary);margin-right:6px}
+.rows{margin-top:40px;border-top:1px solid var(--primary)}
+.row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr) minmax(0,.8fr);gap:40px;padding:40px 0;border-bottom:1px solid var(--border);align-items:start}
+.row p{color:var(--muted)}
+.row ul{list-style:none;padding:0;font-size:15px}
+.row li{padding-left:20px;position:relative;margin-bottom:6px}
+.row li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:2px;background:var(--secondary)}
+.more{display:inline-block;margin-top:12px;font-weight:600;color:var(--tertiary);text-underline-offset:4px}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:48px;position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;left:0;right:0;top:19px;height:2px;background:var(--border)}
+.steps li{counter-increment:s;position:relative;padding-top:64px}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:9999px;background:var(--secondary);color:#fff;font:600 18px/40px var(--font-body);text-align:center;z-index:1}
+.steps h3{font-size:24px;margin-bottom:8px}
 .steps p{color:var(--muted)}
-.quote{margin:0}.quote blockquote{font:500 20px/1.5 Fraunces,Georgia,serif;color:var(--primary);margin-bottom:16px}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:32px 24px}
+.stats div{border-top:2px solid var(--primary);padding-top:12px}
+.stats b{display:block;font:600 40px/1.1 var(--font-display);color:var(--primary)}
+.stats span{font-size:14px;color:var(--muted)}
+.reg{grid-column:1/-1;font-size:14px;color:var(--muted)}
+.quotes{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;margin-top:40px}
+.quote{margin:0}
+.quote blockquote{font:500 20px/1.5 var(--font-display);color:var(--primary);margin-bottom:12px}
 .quote cite{font-style:normal;color:var(--muted);font-size:14px}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
-.facts dl{display:grid;grid-template-columns:auto 1fr;gap:12px 24px}
-.facts dt{font-weight:600;color:var(--primary)}.facts dd{margin:0}
-.contact-card{background:var(--primary);color:#fff;border-radius:24px;padding:48px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
-.contact-card h2{color:#fff;margin-bottom:8px}.contact-card p{color:#E6EDF2}
+.quote.big blockquote{font-size:clamp(26px,3.4vw,36px);line-height:1.25}
+.quote+.quote{padding-top:24px;border-top:1px solid var(--border);margin-top:24px}
+.contact-card{background:var(--primary);color:#fff;border-radius:24px;padding:48px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.contact-card h2{color:#fff;margin-bottom:8px}.contact-card p{color:var(--on-dark-muted)}
 .contact-card .btn-p{background:#fff;color:var(--primary)}.contact-card .btn-p:hover{background:var(--alt)}
 footer{padding:48px 0 96px;font-size:14px;color:var(--muted);border-top:1px solid var(--border)}
 footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
 .callbar{display:none}
 @media(max-width:900px){
  section{padding:64px 0}.hero{padding:48px 0 64px}
- .hero .wrap,.facts,.contact-card{grid-template-columns:1fr;gap:32px}
- .grid3{grid-template-columns:1fr}
+ .hero .wrap,.facts,.contact-card,.quotes,.row{grid-template-columns:minmax(0,1fr);gap:24px}
+ .row{padding:32px 0}
+ .steps{grid-template-columns:minmax(0,1fr);gap:32px}.steps::before{display:none}
  nav a:not(.btn){display:none}
  .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:20;padding:12px 16px;background:var(--neutral);border-top:1px solid var(--border)}
  .callbar .btn{flex:1}
 }
+@media(max-width:420px){.btn{padding:0 20px}.contact-card{padding:32px 24px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 <script type="application/ld+json">
@@ -102,11 +119,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
    </div>
    <p class="hours">Czyżówka 16/205, Kraków · pon–pt 09:00–18:00</p>
   </div>
-  <aside class="portrait" aria-label="Marcin Nowak">
+  <aside class="side" aria-label="Marcin Nowak">
    <!-- DEMO: replace with assets/marcin-nowak.png (382×510, card size only) -->
    <div class="mono" aria-hidden="true">MN</div>
    <strong>Marcin Nowak</strong>
    <span>Ekspert finansowy · 12 lat w bankowości i doradztwie</span>
+   <p class="rating"><b>4,9 / 5</b>z 64 opinii (demo)</p>
   </aside>
  </div>
 </section>
@@ -114,24 +132,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
 <section class="alt" id="uslugi">
  <div class="wrap">
   <h2>Trzy rodzaje finansowania, jedna osoba do kontaktu</h2>
-  <div class="grid3">
-   <article class="card">
+  <div class="rows">
+   <article class="row">
     <h3>Kredyt hipoteczny</h3>
-    <p>Zakup mieszkania lub domu, budowa, refinansowanie obecnego kredytu.</p>
+    <div><p>Zakup mieszkania lub domu, budowa, refinansowanie obecnego kredytu.</p><a class="more" href="/kredyt-hipoteczny/">Zobacz, jak to wygląda →</a></div>
     <ul><li>Ocena zdolności kredytowej</li><li>Lista dokumentów na start</li><li>Kontakt z bankiem w Pana/Pani imieniu</li></ul>
-    <a class="more" href="/kredyt-hipoteczny/">Zobacz, jak to wygląda →</a>
    </article>
-   <article class="card">
+   <article class="row">
     <h3>Kredyt firmowy</h3>
-    <p>Finansowanie dla jednoosobowych działalności i spółek: sprzęt, pojazdy, kapitał obrotowy.</p>
+    <div><p>Finansowanie dla jednoosobowych działalności i spółek: sprzęt, pojazdy, kapitał obrotowy.</p><a class="more" href="/kredyt-firmowy/">Zobacz, jak to wygląda →</a></div>
     <ul><li>Dobór banku do profilu firmy</li><li>Pomoc po odmowie w innym banku</li><li>Leasing jako alternatywa</li></ul>
-    <a class="more" href="/kredyt-firmowy/">Zobacz, jak to wygląda →</a>
    </article>
-   <article class="card">
+   <article class="row">
     <h3>Kredyt gotówkowy</h3>
-    <p>Prywatne wydatki i konsolidacja zobowiązań, bez presji i bez drobnego druku.</p>
+    <div><p>Prywatne wydatki i konsolidacja zobowiązań, bez presji i bez drobnego druku.</p><a class="more" href="/kredyt-gotowkowy/">Zobacz, jak to wygląda →</a></div>
     <ul><li>Porównanie kosztów całkowitych</li><li>Konsolidacja kilku rat w jedną</li><li>Wyjaśnienie umowy przed podpisem</li></ul>
-    <a class="more" href="/kredyt-gotowkowy/">Zobacz, jak to wygląda →</a>
    </article>
   </div>
  </div>
@@ -140,7 +155,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
 <section id="jak-pracuje">
  <div class="wrap">
   <h2>Trzy kroki, bez zobowiązań na starcie</h2>
-  <ol class="steps grid3">
+  <ol class="steps">
    <li><h3>Rozmowa telefoniczna</h3><p>15 minut: opowiada Pan/Pani, czego Pan/Pani potrzebuje. Mówię, czy to ma sens i co przygotować.</p></li>
    <li><h3>Spotkanie na Czyżówce</h3><p>Przeglądamy dokumenty przy kawie. Tłumaczę każdy punkt zwykłymi słowami.</p></li>
    <li><h3>Oferty i wniosek</h3><p>Porównuję propozycje banków, składamy wniosek i jestem do dyspozycji aż do podpisania umowy.</p></li>
@@ -156,23 +171,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
    <p class="lead">Od 12 lat pracuję z kredytami: najpierw w bankowości, od 9 lat jako niezależny ekspert. Wolę dłużej wytłumaczyć niż później tłumaczyć się z umowy.</p>
    <p style="margin-top:24px"><a class="btn btn-s" href="/o-mnie/">Poznaj mnie bliżej</a></p>
   </div>
-  <dl>
-   <dt>Doświadczenie</dt><dd>12 lat w bankowości i doradztwie</dd>
-   <dt>Współpraca</dt><dd>ok. 20 banków</dd>
-   <dt>Rozmowy z klientami</dt><dd>ponad 1 200</dd>
-   <dt>Rejestr</dt><dd>Agent pośrednictwa kredytowego, KNF: DEMO-000000</dd>
-  </dl>
+  <div class="stats">
+   <div><b>12 lat</b><span>w bankowości i doradztwie</span></div>
+   <div><b>ok. 20</b><span>banków we współpracy</span></div>
+   <div><b>1 200+</b><span>rozmów z klientami</span></div>
+   <div><b>480</b><span>uruchomionych kredytów (demo)</span></div>
+   <p class="reg">Agent pośrednictwa kredytowego, nr rejestru KNF: DEMO-000000</p>
+  </div>
  </div>
 </section>
 
 <section id="opinie">
  <div class="wrap">
   <h2>Co mówią osoby, którym pomogłem</h2>
-  <!-- DEMO reviews: replace with real, permissioned ones before launch -->
-  <div class="grid3">
-   <figure class="card quote"><blockquote>„Pan Marcin wytłumaczył wszystko krok po kroku, bez nacisku."</blockquote><cite>Anna K., Kraków</cite></figure>
-   <figure class="card quote"><blockquote>„Kredyt firmowy dostaliśmy po odmowie w naszym banku."</blockquote><cite>Tomasz W., Kraków</cite></figure>
-   <figure class="card quote"><blockquote>„Konsolidacja zajęła dwa spotkania, wszystkie papiery przygotowane."</blockquote><cite>Ewa M., Wieliczka</cite></figure>
+  <!-- DEMO reviews (przykładowe opinie): replace with real, permissioned ones before launch -->
+  <div class="quotes">
+   <figure class="quote big"><blockquote>„Pan Marcin wytłumaczył wszystko krok po kroku, bez nacisku."</blockquote><cite>Anna K., Kraków</cite></figure>
+   <div>
+    <figure class="quote"><blockquote>„Kredyt firmowy dostaliśmy po odmowie w naszym banku."</blockquote><cite>Tomasz W., Kraków</cite></figure>
+    <figure class="quote"><blockquote>„Konsolidacja zajęła dwa spotkania, wszystkie papiery przygotowane."</blockquote><cite>Ewa M., Wieliczka</cite></figure>
+   </div>
   </div>
  </div>
 </section>
