@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marcin Nowak – ekspert finansowy, Kraków</title>
+<meta name="description" content="Marcin Nowak, ekspert finansowy w Krakowie: hipoteki, firmówki, gotówki. Czyżówka 16/205. Tel. 691 661 190.">
+<style>
+:root{--ink:#1b2a2f;--ground:#eef3f1;--sage:#cfe0d2;--straw:#efdfae;--sky:#c9dce8;--rule:#1b2a2f;--flag:#a3361f}
+*{box-sizing:border-box;margin:0}
+body{background:var(--ground);color:var(--ink);font:18px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+.confirm{background:#fff;border:1.5px dashed var(--flag);color:var(--flag);padding:.1em .4em;font-size:.82em;font-weight:600}
+/* hero: three fields seen from above, cut by one diagonal */
+.hero{position:relative;overflow:hidden;padding:clamp(1.5rem,4vw,3rem) clamp(1rem,5vw,4rem) 0}
+.top{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-weight:600}
+.top a{text-decoration:none}
+.fields{margin:clamp(1.5rem,5vw,4rem) calc(-1*clamp(1rem,5vw,4rem)) 0;transform:rotate(-6deg) scale(1.15);transform-origin:left center}
+.field{padding:clamp(.4rem,1.5vw,1.2rem) clamp(1.5rem,7vw,6rem);position:relative}
+.field h2{font-size:clamp(3.2rem,15vw,12rem);line-height:.95;font-weight:900;letter-spacing:-.04em;font-family:Impact,"Arial Narrow Bold","Helvetica Neue",sans-serif;text-transform:lowercase}
+.field small{display:block;font-size:1rem;margin-top:.3rem}
+/* furrows: each field is ploughed at its own angle */
+.f1{background:repeating-linear-gradient(86deg,var(--sage) 0 14px,#c4d8c8 14px 17px)}
+.f2{background:repeating-linear-gradient(98deg,var(--straw) 0 22px,#e6d39a 22px 24px);margin-left:6vw}
+.f3{background:repeating-linear-gradient(90deg,var(--sky) 0 9px,#bcd2e0 9px 10px);margin-left:2vw}
+.name{padding:clamp(3rem,8vw,6rem) clamp(1rem,5vw,4rem) 2rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,300px);gap:2rem;align-items:end}
+.name h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.05;letter-spacing:-.02em}
+.name p{margin-top:.6rem}
+.portrait{aspect-ratio:382/510;background:var(--sage);display:grid;place-items:center;text-align:center;padding:1rem;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.call{display:inline-block;margin-top:1.4rem;background:var(--ink);color:var(--ground);padding:1rem 1.6rem;font-size:1.4rem;font-weight:800;text-decoration:none}
+.call:focus-visible,.top a:focus-visible{outline:3px solid var(--flag);outline-offset:3px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));border-top:2px solid var(--rule)}
+.info section{padding:1.6rem clamp(1rem,5vw,4rem);border-bottom:1px solid var(--rule)}
+.info h3{font-size:1rem;margin-bottom:.6rem}
+.info table{border-collapse:collapse;width:100%;max-width:22rem}
+.info td{padding:.15rem 0}.info td:last-child{text-align:right}
+.gaps{padding:2rem clamp(1rem,5vw,4rem) 6rem;max-width:60rem}
+.gaps h3{margin-bottom:.8rem}
+.gaps ul{list-style:none;padding:0;display:grid;gap:.6rem}
+footer{padding:1.5rem clamp(1rem,5vw,4rem);border-top:2px solid var(--rule);font-size:.9rem}
+@media(max-width:640px){.name{grid-template-columns:1fr}.portrait{max-width:220px}}
+@media(prefers-reduced-motion:no-preference){.call{transition:transform .12s}.call:active{transform:translateY(2px)}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="top"><span>Marcin Nowak · Kraków</span><a href="tel:+48691661190">691 661 190</a></div>
+  <div class="fields" aria-label="Zakres pomocy">
+    <div class="field f1"><h2>hipoteki</h2></div>
+    <div class="field f2"><h2>firmówki</h2><small>kredyty dla firm</small></div>
+    <div class="field f3"><h2>gotówki</h2><small>kredyty gotówkowe</small></div>
+  </div>
+</header>
+
+<main>
+<div class="name">
+  <div>
+    <h1>Marcin Nowak,<br>ekspert finansowy</h1>
+    <p>Hipoteki, firmówki, gotówki. Kraków, Czyżówka 16/205.</p>
+    <a class="call" href="tel:+48691661190">Zadzwoń: 691 661 190</a>
+  </div>
+  <div class="portrait">
+    <img src="../../assets/marcin-nowak.png" alt="Marcin Nowak" width="382" height="510" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'confirm',textContent:'[CONFIRM: plik assets/marcin-nowak.png nie jest w repo]'}))">
+  </div>
+</div>
+
+<div class="info">
+  <section>
+    <h3>Biuro</h3>
+    <p>Czyżówka 16/205<br>30-526 Kraków</p>
+  </section>
+  <section>
+    <h3>Godziny</h3>
+    <table>
+      <tr><td>poniedziałek – piątek</td><td>09:00–18:00</td></tr>
+      <tr><td>sobota, niedziela</td><td>zamknięte</td></tr>
+    </table>
+  </section>
+  <section>
+    <h3>Telefon</h3>
+    <p><a href="tel:+48691661190">691 661 190</a></p>
+  </section>
+</div>
+
+<div class="gaps">
+  <h3>Do uzupełnienia przed publikacją</h3>
+  <ul>
+    <li><span class="confirm">[CONFIRM: firma / sieć, którą reprezentuje; forma prawna]</span></li>
+    <li><span class="confirm">[CONFIRM: numer rejestru KNF i wymagane oznaczenie „agent firmy …”]</span></li>
+    <li><span class="confirm">[CONFIRM: współpracujące banki]</span></li>
+    <li><span class="confirm">[CONFIRM: sposób wynagradzania – opłaty dla klienta]</span></li>
+    <li><span class="confirm">[CONFIRM: opinie klientów wraz ze zgodą na cytowanie]</span></li>
+    <li><span class="confirm">[CONFIRM: e-mail, doświadczenie, certyfikaty]</span></li>
+    <li><span class="confirm">[CONFIRM: wymagane zapisy prawne, w tym reprezentatywny przykład RRSO]</span></li>
+  </ul>
+</div>
+</main>
+<footer>Marcin Nowak, ekspert finansowy · Czyżówka 16/205, 30-526 Kraków · <a href="tel:+48691661190">691 661 190</a></footer>
+</body>
+</html>
