@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doradca kredytowy Kraków | Marcin Nowak, ekspert finansowy</title>
+<meta name="description" content="Marcin Nowak, ekspert finansowy w Krakowie. Kredyty hipoteczne, firmowe i gotówkowe wytłumaczone prostymi słowami. Zadzwoń lub umów spotkanie na Czyżówce.">
+<link rel="canonical" href="https://nowak-finanse.example/">
+<style>
+/* DEMO: Fraunces + Inter fall back to Georgia/system until self-hosted */
+:root{
+ --primary:#1F3A4D;--secondary:#4F6B5E;--tertiary:#A8482F;
+ --neutral:#FAF6F0;--surface:#fff;--alt:#F1E9DD;
+ --text:#1E252B;--muted:#55606A;--border:#DDD2C2;
+ --ease:cubic-bezier(.23,1,.32,1)
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 16px/1.65 Inter,system-ui,sans-serif;background:var(--neutral);color:var(--text);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--primary);font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(36px,5.5vw,52px);line-height:1.1}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.2;margin-bottom:16px}
+h3{font-size:24px;line-height:1.3;margin-bottom:8px}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.alt{background:var(--alt)}
+.lead{font-size:19px;color:var(--muted);max-width:56ch}
+.sub{color:var(--muted);max-width:52ch}
+.num{font-variant-numeric:tabular-nums}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:9999px;font:600 16px/1 Inter,system-ui,sans-serif;text-decoration:none;border:1px solid transparent;transition:background-color .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),transform .15s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--tertiary);color:#fff}
+.btn-s{background:var(--surface);color:var(--primary);border-color:var(--border)}
+@media(hover:hover){.btn-p:hover{background:var(--primary)}.btn-s:hover{border-color:var(--primary)}}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:var(--neutral);border-bottom:1px solid var(--border)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:24px}
+.logo{font:600 20px/1.2 Fraunces,Georgia,serif;color:var(--primary);text-decoration:none}
+.logo small{display:block;font:400 13px/1.2 Inter,system-ui,sans-serif;color:var(--muted)}
+nav{display:flex;gap:24px;align-items:center}
+nav a:not(.btn){text-decoration:none;font-weight:500;transition:color .2s var(--ease)}
+@media(hover:hover){nav a:not(.btn):hover{color:var(--tertiary)}}
+
+/* open-now status: the signature detail, driven by the real hours */
+.status{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.status::before{content:"";width:8px;height:8px;border-radius:9999px;background:var(--muted)}
+.status[data-open="true"]::before{background:var(--secondary)}
+.status[data-open="true"]{color:var(--text)}
+.contact-card .status{color:#E6EDF2}
+.contact-card .status::before{background:#9BB3A6}
+.contact-card .status[data-open="false"]::before{background:#8896A1}
+
+/* hero */
+.hero{padding:88px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:center}
+.hero p.lead{margin:24px 0 32px}
+.cta{display:flex;gap:16px;flex-wrap:wrap}
+.hero .status{margin-top:24px}
+.note{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:32px}
+.note h2{font-size:26px;line-height:1.25;margin-bottom:4px}
+.note p.sm{color:var(--muted);font-size:14px;margin-bottom:20px}
+.note ul{list-style:none;padding:0;margin-bottom:24px}
+.note li{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--border)}
+.note li::before{content:"";flex:none;width:16px;height:16px;margin-top:4px;border:1.5px solid var(--secondary);border-radius:4px}
+.who{display:flex;align-items:center;gap:16px;padding-top:20px;border-top:1px solid var(--border)}
+/* DEMO: replace .av with assets/marcin-nowak.png (382×510, card size only) */
+.av{flex:none;width:48px;height:48px;border-radius:9999px;background:var(--alt);display:grid;place-items:center;font:600 18px Fraunces,Georgia,serif;color:var(--primary)}
+.who strong{display:block;font-weight:600;color:var(--primary);line-height:1.3}
+.who span{color:var(--muted);font-size:14px;line-height:1.4;display:block}
+
+/* services: one wide card, two narrow */
+.svc{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto;gap:24px;margin-top:48px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:32px;display:flex;flex-direction:column;transition:border-color .2s var(--ease)}
+@media(hover:hover){.card:hover{border-color:var(--primary)}}
+.card.main{grid-row:span 2;padding:40px}
+.card p{color:var(--muted);margin-bottom:20px}
+.card ul{list-style:none;padding:0;margin-bottom:24px;font-size:15px}
+.card li{padding-left:20px;position:relative;margin-bottom:8px}
+.card li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:2px;background:var(--secondary)}
+.card .more{margin-top:auto;font-weight:600;color:var(--tertiary);text-decoration:none}
+.card .more:hover{text-decoration:underline}
+.card.main h3{font-size:32px}
+
+/* process: connected row */
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:48px;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-top:64px}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;z-index:1;width:40px;height:40px;border-radius:9999px;background:var(--secondary);color:#fff;font:600 18px/40px Inter,sans-serif;text-align:center}
+.steps li::after{content:"";position:absolute;top:19px;left:40px;right:-32px;height:2px;background:var(--border)}
+.steps li:last-child::after{display:none}
+.steps p{color:var(--muted)}
+.fine{margin-top:32px;color:var(--muted);font-size:14px}
+
+/* about */
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.facts dl{display:grid;grid-template-columns:auto 1fr;gap:12px 32px}
+.facts dt{font-weight:600;color:var(--primary)}
+.facts dd{margin:0}
+
+/* reviews: one lead quote, two small */
+.rev{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:24px;margin-top:48px}
+.rev figure{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.rev .lead-q{grid-row:span 2;padding:40px}
+.rev blockquote{font:500 20px/1.5 Fraunces,Georgia,serif;color:var(--primary)}
+.rev .lead-q blockquote{font-size:30px;line-height:1.3}
+.rev cite{font-style:normal;color:var(--muted);font-size:14px}
+
+/* contact */
+.contact-card{background:var(--primary);color:#fff;border-radius:24px;padding:48px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
+.contact-card h2{color:#fff;margin-bottom:8px}
+.contact-card p{color:#E6EDF2}
+.contact-card .status{margin-top:16px}
+.contact-card .btn-p{background:#fff;color:var(--primary)}
+@media(hover:hover){.contact-card .btn-p:hover{background:var(--alt)}}
+
+footer{padding:48px 0 96px;font-size:14px;color:var(--muted);border-top:1px solid var(--border)}
+footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.callbar{display:none}
+
+/* one entrance on load */
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hero .wrap>*{animation:up .5s var(--ease) both}
+.hero .wrap>*:nth-child(2){animation-delay:80ms}
+
+@media(max-width:900px){
+ section{padding:64px 0}.hero{padding:48px 0 64px}
+ .hero .wrap,.facts,.contact-card,.svc,.rev,.steps{grid-template-columns:1fr;gap:24px}
+ .card.main,.rev .lead-q{grid-row:auto}
+ .steps li::after{display:none}
+ .rev .lead-q blockquote{font-size:24px}
+ nav a:not(.btn),header .status{display:none}
+ .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:20;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--neutral);border-top:1px solid var(--border)}
+ .callbar .btn{flex:1}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Marcin Nowak, ekspert finansowy","url":"https://nowak-finanse.example/","telephone":"+48691661190","email":"kontakt@nowak-finanse.example","address":{"@type":"PostalAddress","streetAddress":"Czyżówka 16/205","postalCode":"30-526","addressLocality":"Kraków","addressCountry":"PL"},"areaServed":"Kraków","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}],"employee":{"@type":"Person","name":"Marcin Nowak","jobTitle":"Ekspert finansowy"}}
+</script>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="logo" href="/">Marcin Nowak<small>ekspert finansowy, Kraków</small></a>
+  <nav aria-label="Główna">
+   <span class="status" data-status>pon–pt 09:00–18:00</span>
+   <a href="/kredyt-hipoteczny/">Kredyt hipoteczny</a>
+   <a href="/kredyt-firmowy/">Kredyt firmowy</a>
+   <a href="/kredyt-gotowkowy/">Kredyt gotówkowy</a>
+   <a href="/o-mnie/">O mnie</a>
+   <a class="btn btn-p" href="tel:+48691661190">Zadzwoń</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Marcin Nowak, ekspert finansowy w Krakowie. Kredyt wytłumaczony prostymi słowami.</h1>
+   <p class="lead">Hipoteki, kredyty dla firm i gotówkowe. Porównam oferty z około 20 banków i poprowadzę Pana/Panią krok po kroku do podpisu umowy.</p>
+   <div class="cta">
+    <a class="btn btn-p" href="tel:+48691661190">Zadzwoń: 691 661 190</a>
+    <a class="btn btn-s" href="#kontakt">Umów spotkanie</a>
+   </div>
+   <p class="status" data-status>Czyżówka 16/205, Kraków · pon–pt 09:00–18:00</p>
+  </div>
+  <aside class="note" aria-label="Pierwsza rozmowa">
+   <h2>Pierwsza rozmowa, 15 minut</h2>
+   <p class="sm">Wystarczy, że ma Pan/Pani pod ręką:</p>
+   <ul>
+    <li>Cel kredytu i orientacyjną kwotę</li>
+    <li>Informację o dochodach</li>
+    <li>Listę obecnych zobowiązań</li>
+   </ul>
+   <div class="who">
+    <div class="av" aria-hidden="true">MN</div>
+    <div><strong>Marcin Nowak</strong><span>12 lat w bankowości i doradztwie</span></div>
+   </div>
+  </aside>
+ </div>
+</section>
+
+<section class="alt" id="uslugi">
+ <div class="wrap">
+  <h2>Trzy rodzaje finansowania, jedna osoba do kontaktu</h2>
+  <div class="svc">
+   <article class="card main">
+    <h3>Kredyt hipoteczny</h3>
+    <p>Zakup mieszkania lub domu, budowa, refinansowanie obecnego kredytu. To najdłuższa rozmowa, więc zaczynamy od niej: policzymy zdolność kredytową, zanim obejrzy Pan/Pani pierwsze mieszkanie.</p>
+    <ul><li>Ocena zdolności kredytowej</li><li>Lista dokumentów na start</li><li>Kontakt z bankiem w Pana/Pani imieniu</li><li>Wsparcie aż do aktu notarialnego</li></ul>
+    <a class="more" href="/kredyt-hipoteczny/">Co przygotować na hipotekę →</a>
+   </article>
+   <article class="card">
+    <h3>Kredyt firmowy</h3>
+    <p>Dla jednoosobowych działalności i spółek: sprzęt, pojazdy, kapitał obrotowy. Pomagam też po odmowie w innym banku.</p>
+    <a class="more" href="/kredyt-firmowy/">Jak wygląda rozmowa o firmie →</a>
+   </article>
+   <article class="card">
+    <h3>Kredyt gotówkowy</h3>
+    <p>Prywatne wydatki i konsolidacja kilku rat w jedną. Porównuję koszty całkowite, nie tylko ratę.</p>
+    <a class="more" href="/kredyt-gotowkowy/">Jak porównuję koszty →</a>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="jak-pracuje">
+ <div class="wrap">
+  <h2>Trzy kroki, bez zobowiązań na starcie</h2>
+  <ol class="steps">
+   <li><h3>Rozmowa telefoniczna</h3><p>15 minut: opowiada Pan/Pani, czego Pan/Pani potrzebuje. Mówię, czy to ma sens i co przygotować.</p></li>
+   <li><h3>Spotkanie na Czyżówce</h3><p>Przeglądamy dokumenty przy kawie. Tłumaczę każdy punkt zwykłymi słowami.</p></li>
+   <li><h3>Oferty i wniosek</h3><p>Porównuję propozycje banków, składamy wniosek i jestem do dyspozycji aż do podpisania umowy.</p></li>
+  </ol>
+  <p class="fine">Usługa dla klienta jest bezpłatna, wynagrodzenie otrzymuję od banku. (Treść demonstracyjna)</p>
+ </div>
+</section>
+
+<section class="alt" id="o-mnie">
+ <div class="wrap facts">
+  <div>
+   <h2>Niezależny doradca z Krakowa</h2>
+   <p class="lead">Od 12 lat pracuję z kredytami: najpierw w bankowości, od 9 lat jako niezależny ekspert. Wolę dłużej wytłumaczyć niż później tłumaczyć się z umowy.</p>
+   <p style="margin-top:24px"><a class="btn btn-s" href="/o-mnie/">Poznaj mnie bliżej</a></p>
+  </div>
+  <dl class="num">
+   <dt>Doświadczenie</dt><dd>12 lat w bankowości i doradztwie</dd>
+   <dt>Współpraca</dt><dd>ok. 20 banków</dd>
+   <dt>Rozmowy z klientami</dt><dd>ponad 1 200</dd>
+   <dt>Rejestr</dt><dd>Agent pośrednictwa kredytowego, KNF: DEMO-000000</dd>
+  </dl>
+ </div>
+</section>
+
+<section id="opinie">
+ <div class="wrap">
+  <h2>Co mówią osoby, którym pomogłem</h2>
+  <!-- DEMO reviews: replace with real, permissioned ones before launch -->
+  <div class="rev">
+   <figure class="lead-q"><blockquote>„Kredyt firmowy dostaliśmy po odmowie w naszym banku."</blockquote><cite>Tomasz W., Kraków</cite></figure>
+   <figure><blockquote>„Pan Marcin wytłumaczył wszystko krok po kroku, bez nacisku."</blockquote><cite>Anna K., Kraków</cite></figure>
+   <figure><blockquote>„Konsolidacja zajęła dwa spotkania, wszystkie papiery przygotowane."</blockquote><cite>Ewa M., Wieliczka</cite></figure>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="kontakt">
+ <div class="wrap">
+  <div class="contact-card">
+   <div>
+    <h2>Porozmawiajmy o Pana/Pani sprawie</h2>
+    <p>Czyżówka 16/205, 30-526 Kraków<br>Poniedziałek–piątek 09:00–18:00 · sobota i niedziela zamknięte</p>
+    <p class="status" data-status>pon–pt 09:00–18:00</p>
+   </div>
+   <a class="btn btn-p" href="tel:+48691661190">Zadzwoń: 691 661 190</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><strong>Marcin Nowak, ekspert finansowy</strong><br>Czyżówka 16/205, 30-526 Kraków<br>kontakt@nowak-finanse.example</div>
+  <div><a href="/polityka-prywatnosci/">Polityka prywatności</a><br><a href="/polityka-cookies/">Polityka cookies</a></div>
+  <div>Strona demonstracyjna. Dane, opinie i numer rejestru są fikcyjne.</div>
+ </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-p" href="tel:+48691661190">Zadzwoń: 691 661 190</a></div>
+
+<script>
+// Open-now status from the real hours (pon–pt 09:00–18:00, Europe/Warsaw). Without JS the static hours text stays.
+(function(){
+ var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Warsaw',weekday:'short',hour:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+ var get=function(t){return p.filter(function(x){return x.type===t})[0].value};
+ var day=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(get('weekday')),h=+get('hour');
+ var work=day<5,open=work&&h>=9&&h<18,text;
+ if(open)text='Otwarte teraz · do 18:00';
+ else if(work&&h<9)text='Zamknięte · otwieramy dziś o 9:00';
+ else if(day<4)text='Zamknięte · otwieramy jutro o 9:00';
+ else text='Zamknięte · otwieramy w poniedziałek o 9:00';
+ document.querySelectorAll('[data-status]').forEach(function(el){el.dataset.open=open;el.textContent=text});
+})();
+</script>
+</body>
+</html>
